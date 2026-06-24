@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Circle - Soft Green -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,54m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0"/>
+
+    <!-- Inner White Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+
+    <!-- Baby Bowl - Orange -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M34,62 Q34,72 54,72 Q74,72 74,62 L74,58 Q74,56 72,56 L36,56 Q34,56 34,58 Z"/>
+
+    <!-- Bowl Rim -->
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M32,54 Q32,58 34,58 L74,58 Q76,58 76,54 Q76,50 54,50 Q32,50 32,54 Z"/>
+
+    <!-- Baby Spoon - Yellow/Gold -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M58,35 Q62,30 66,35 Q70,40 66,45 Q62,50 58,45 Q54,40 58,35 Z"/>
+
+    <!-- Spoon Handle -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M60,44 L64,44 L64,68 L60,68 Z"/>
+
+    <!-- Carrot - Orange -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M42,42 L50,42 L46,52 Z"/>
+
+    <!-- Carrot Leaves - Green -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M44,42 Q42,38 44,36 Q46,38 44,42 Z"/>
+
+    <!-- Broccoli - Green -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M48,38 Q52,32 56,38 Q52,40 48,38 Z"/>
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M50,36 L50,42"/>
+
+</vector>

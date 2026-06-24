@@ -1,0 +1,127 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "date": "2026-06-13",
+    "description": "图片来源追踪表，记录所有图片的来源、授权和验证状态",
+    "source_rating_system": "S=国家卫健委/WHO/CDC/中国营养学会官方, A=三甲医院/专业图库/食物成分表, B=AI生成（经人工审核）, C=免费图库（需核实）",
+    "verification_process": "初审（产品团队）→ 专业审核（营养师/医学顾问）→ 标记verified"
+  },
+  "sources": [
+    {
+      "source_id": "SRC001",
+      "name": "中国食物成分表（第六版）",
+      "type": "官方出版物",
+      "rating": "A",
+      "url": "https://nlc.chinanutri.cn/",
+      "license": "学术引用，需注明出处",
+      "covers": ["食材实物图"],
+      "image_count": 75,
+      "notes": "权威食材营养数据来源，提供食材实物图片",
+      "status": "待获取"
+    },
+    {
+      "source_id": "SRC002",
+      "name": "中国居民膳食指南（2022）",
+      "type": "官方指南",
+      "rating": "S",
+      "url": "dg.cnsoc.org",
+      "license": "官方引用",
+      "covers": ["质地参考图", "喂养指导图"],
+      "image_count": 10,
+      "notes": "质地阶段权威参考，包含泥糊状、颗粒状等示例图",
+      "status": "待获取"
+    },
+    {
+      "source_id": "SRC003",
+      "name": "DALL-E 3 AI生成",
+      "type": "AI生成",
+      "rating": "B",
+      "url": "N/A",
+      "license": "自有，可商用",
+      "covers": ["食谱成品图", "食材制备图", "知识卡片配图"],
+      "image_count": 115,
+      "notes": "经人工审核后使用，标注'AI生成'，需严格验证与文字匹配",
+      "status": "待生成"
+    },
+    {
+      "source_id": "SRC004",
+      "name": "Unsplash",
+      "type": "免费图库",
+      "rating": "B",
+      "url": "https://unsplash.com",
+      "license": "免费商用，无需署名",
+      "covers": ["部分食材实物图"],
+      "image_count": 30,
+      "notes": "需核实图片内容准确性，确保与中文名称一致",
+      "status": "待获取"
+    },
+    {
+      "source_id": "SRC005",
+      "name": "Material Icons",
+      "type": "开源图标库",
+      "rating": "B",
+      "url": "https://fonts.google.com/icons",
+      "license": "Apache License 2.0",
+      "covers": ["警示图标", "功能图标"],
+      "image_count": 20,
+      "notes": "用于禁忌清单警示和功能图标",
+      "status": "待获取"
+    }
+  ],
+  "image_categories": {
+    "ingredients": {
+      "description": "食材图片",
+      "subcategories": ["main（主图）", "prepared（制备后状态图）"],
+      "total_expected": 150,
+      "completed": 0
+    },
+    "recipes": {
+      "description": "食谱图片",
+      "subcategories": ["final（成品图）", "steps（步骤图）"],
+      "total_expected": 30,
+      "completed": 0
+    },
+    "texture": {
+      "description": "质地参考图",
+      "subcategories": ["reference（参考图）", "comparison（对比图）"],
+      "total_expected": 10,
+      "completed": 0
+    },
+    "knowledge": {
+      "description": "知识卡片配图",
+      "subcategories": ["illustration（插图）"],
+      "total_expected": 10,
+      "completed": 0
+    },
+    "allergens": {
+      "description": "过敏原图片",
+      "subcategories": ["allergen（过敏原）"],
+      "total_expected": 15,
+      "completed": 0
+    },
+    "guidance": {
+      "description": "月龄指导配图",
+      "subcategories": ["milestone（里程碑）"],
+      "total_expected": 5,
+      "completed": 0
+    },
+    "icons": {
+      "description": "图标资源",
+      "subcategories": ["warning（警示）", "function（功能）"],
+      "total_expected": 20,
+      "completed": 0
+    }
+  },
+  "total_images": 240,
+  "verified_images": 0,
+  "pending_images": 240,
+  "verification_checklist": [
+    "名称匹配：图片展示的食材/食谱与name_zh/name一致",
+    "分类匹配：图片食材类别与category一致",
+    "质地匹配：图片质地与texture_stage描述一致",
+    "月龄匹配：图片食物形态与intro_month_suggest一致",
+    "营养匹配：图片颜色/状态与nutrition_highlight一致",
+    "过敏原匹配：图片是否正确展示过敏原",
+    "安全匹配：图片是否包含禁忌食物/危险操作"
+  ]
+}

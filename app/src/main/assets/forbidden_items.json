@@ -1,0 +1,396 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "date": "2026-06-12",
+    "source_rating_system": "S=国家卫健委/WHO/CDC/中国营养学会官方, A=三甲医院/期刊, B=平台审核内容, C=网络参考",
+    "disclaimer": "本数据仅供参考，具体喂养方案请遵医嘱。",
+    "note": "以下禁忌基于严格模式（S级来源），标注了明确的年龄限制和科学依据。"
+  },
+  "data": [
+    {
+      "item_id": "F001",
+      "item_name": "蜂蜜及含蜂蜜制品",
+      "item_name_en": "Honey and honey-containing products",
+      "forbidden_age_max_month": 12,
+      "forbidden_age_note": "1周岁内严格禁止",
+      "reason": "蜂蜜中可能含有肉毒杆菌孢子，婴儿肠道未发育完善、胃酸分泌不足，无法抑制肉毒杆菌孢子萌发，可能导致肉毒杆菌中毒（婴儿型肉毒中毒），严重时可危及生命",
+      "risk_type": "health",
+      "risk_level": "critical",
+      "severity_desc": "可能致命",
+      "exception_note": "1岁后可在医生指导下尝试",
+      "related_symptoms": [
+        "便秘",
+        "吸吮无力",
+        "哭声微弱",
+        "肌张力低下",
+        "呼吸困难"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. Guideline for complementary feeding of children aged 6-23 months(2023)",
+        "美国儿科学会(AAP). 婴儿肉毒中毒预防指南"
+      ]
+    },
+    {
+      "item_id": "F002",
+      "item_name": "整颗坚果/整粒花生",
+      "item_name_en": "Whole nuts / whole peanuts",
+      "forbidden_age_max_month": 48,
+      "forbidden_age_note": "4岁前禁止整颗食用，2-4岁可尝试坚果酱/坚果碎",
+      "reason": "坚果体积小、质地硬、形状圆滑，极易卡在气管造成气道梗阻窒息；同时坚果是常见过敏原",
+      "risk_type": "safety",
+      "risk_level": "critical",
+      "severity_desc": "高窒息风险",
+      "exception_note": "2岁后可尝试坚果酱（涂抹于面包）、3-4岁后可尝试极碎的坚果碎",
+      "related_symptoms": [
+        "气道梗阻",
+        "窒息",
+        "呛咳",
+        "呼吸困难",
+        "面部发紫"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. Guideline for complementary feeding of children aged 6-23 months(2023)"
+      ]
+    },
+    {
+      "item_id": "F003",
+      "item_name": "盐（氯化钠）",
+      "item_name_en": "Salt (sodium chloride)",
+      "forbidden_age_max_month": 12,
+      "forbidden_age_note": "1岁内不额外添加；1-2岁盐≤1.5g/天；2-3岁盐≤2g/天",
+      "reason": "婴儿肾脏功能未发育成熟，过早摄入盐会增加肾脏负担；高盐饮食增加今后高血压和心血管疾病风险；影响宝宝味觉发育，形成重口味偏好",
+      "risk_type": "health",
+      "risk_level": "high",
+      "severity_desc": "长期健康风险",
+      "exception_note": "天然食物中含有的钠（如母乳、肉类、蔬菜）已能满足需求，无需额外添加食盐",
+      "related_symptoms": [
+        "肾脏负担加重",
+        "味觉偏好改变",
+        "长期高血压风险"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "国家卫生健康委. 婴幼儿营养喂养评估服务指南(2025)"
+      ]
+    },
+    {
+      "item_id": "F004",
+      "item_name": "添加糖/游离糖",
+      "item_name_en": "Added sugars / free sugars",
+      "forbidden_age_max_month": 24,
+      "forbidden_age_note": "2岁内不额外添加糖",
+      "reason": "过多的糖摄入可导致龋齿、儿童肥胖、影响正餐食欲；过早嗜甜可影响味觉发育，导致偏食",
+      "risk_type": "health",
+      "risk_level": "high",
+      "severity_desc": "龋齿/肥胖风险",
+      "exception_note": "水果中的天然糖分不属于添加糖，但果汁除外（果汁应限制）",
+      "related_symptoms": [
+        "龋齿",
+        "肥胖",
+        "食欲下降",
+        "嗜甜偏食"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. Guideline for complementary feeding of children aged 6-23 months(2023)"
+      ]
+    },
+    {
+      "item_id": "F005",
+      "item_name": "含糖饮料/碳酸饮料",
+      "item_name_en": "Sugar-sweetened beverages / carbonated drinks",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁内不建议",
+      "reason": "高糖高热量但低营养，易导致肥胖和龋齿；含咖啡因或磷酸可能影响钙吸收",
+      "risk_type": "health",
+      "risk_level": "high",
+      "severity_desc": "肥胖/龋齿风险",
+      "exception_note": "白开水和母乳/配方奶是最佳饮品",
+      "related_symptoms": [
+        "龋齿",
+        "肥胖",
+        "营养不良",
+        "食欲下降"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. Guideline for complementary feeding of children aged 6-23 months(2023)"
+      ]
+    },
+    {
+      "item_id": "F006",
+      "item_name": "果汁（包括100%果汁）",
+      "item_name_en": "Fruit juice (including 100% juice)",
+      "forbidden_age_max_month": 12,
+      "forbidden_age_note": "1岁内不建议；1-3岁限制摄入",
+      "reason": "榨果汁过程中丢弃了果肉中的不溶性膳食纤维，维生素C等也有损失；含糖量高，易导致龋齿和肥胖；喝惯甜味果汁后不爱喝水",
+      "risk_type": "health",
+      "risk_level": "medium",
+      "severity_desc": "龋齿/营养失衡",
+      "exception_note": "直接吃水果优于喝果汁；如饮用，1-3岁每日不超过120ml，需稀释",
+      "related_symptoms": [
+        "龋齿",
+        "肥胖",
+        "不爱喝水"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "美国儿科学会(AAP). 儿童果汁摄入指南"
+      ]
+    },
+    {
+      "item_id": "F007",
+      "item_name": "纯牛奶/鲜牛奶",
+      "item_name_en": "Whole cow's milk / fresh milk",
+      "forbidden_age_max_month": 12,
+      "forbidden_age_note": "1岁内禁止作为主食奶",
+      "reason": "牛奶中的蛋白质和矿物质含量较高，婴儿肾脏难以处理；缺少铁和维生素C，易导致缺铁性贫血；牛奶蛋白可能引起过敏",
+      "risk_type": "health",
+      "risk_level": "high",
+      "severity_desc": "缺铁/肾脏负担",
+      "exception_note": "1岁后可逐步引入巴氏消毒全脂奶作为辅食一部分；如牛奶蛋白过敏需用深度水解/氨基酸配方",
+      "related_symptoms": [
+        "缺铁性贫血",
+        "肠道出血",
+        "牛奶蛋白过敏",
+        "肾脏负担"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "美国儿科学会(AAP). 婴儿喂养指南"
+      ]
+    },
+    {
+      "item_id": "F008",
+      "item_name": "生海鲜/生肉/生蛋",
+      "item_name_en": "Raw seafood / raw meat / raw eggs",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁内不建议",
+      "reason": "可能含有寄生虫、细菌（如沙门氏菌、副溶血性弧菌），婴幼儿免疫系统未成熟，感染风险高",
+      "risk_type": "health",
+      "risk_level": "high",
+      "severity_desc": "感染/食物中毒",
+      "exception_note": "所有肉类/鱼类/蛋类必须彻底煮熟后食用",
+      "related_symptoms": [
+        "腹泻",
+        "呕吐",
+        "发热",
+        "食物中毒"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. 食品安全五要点"
+      ]
+    },
+    {
+      "item_id": "F009",
+      "item_name": "含汞量高的鱼类",
+      "item_name_en": "High-mercury fish",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁内避免",
+      "reason": "汞会损害婴幼儿神经系统发育",
+      "risk_type": "health",
+      "risk_level": "high",
+      "severity_desc": "神经发育损害",
+      "exception_note": "可选择低汞鱼类：三文鱼、鳕鱼、鲈鱼、鲫鱼等",
+      "high_mercury_examples": [
+        "鲨鱼",
+        "剑鱼",
+        "金枪鱼（大眼/蓝鳍）",
+        "方头鱼",
+        "国王鲭鱼"
+      ],
+      "related_symptoms": [
+        "神经发育迟缓",
+        "认知障碍"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "WHO. Guideline for complementary feeding of children aged 6-23 months(2023)",
+        "美国FDA/EPA. 鱼类汞含量指南"
+      ]
+    },
+    {
+      "item_id": "F010",
+      "item_name": "咖啡/茶/含咖啡因饮料",
+      "item_name_en": "Coffee / tea / caffeinated beverages",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁内不建议",
+      "reason": "咖啡因会刺激婴儿未成熟的神经系统和心脏，影响睡眠和发育",
+      "risk_type": "health",
+      "risk_level": "high",
+      "severity_desc": "神经/心脏刺激",
+      "exception_note": "无例外",
+      "related_symptoms": [
+        "失眠/易惊醒",
+        "心率加快",
+        "烦躁",
+        "胃肠不适"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ]
+    },
+    {
+      "item_id": "F011",
+      "item_name": "酒精（含酒精食物）",
+      "item_name_en": "Alcohol / alcohol-containing foods",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁内绝对禁止",
+      "reason": "酒精对婴幼儿大脑和肝脏有严重损害，即使是少量",
+      "risk_type": "health",
+      "risk_level": "critical",
+      "severity_desc": "神经/肝脏损害",
+      "exception_note": "无例外（包括酒酿圆子、醉虾等含酒精食物）",
+      "related_symptoms": [
+        "低血糖",
+        "昏迷",
+        "脑损伤",
+        "肝损伤"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. 儿童酒精暴露风险指南"
+      ]
+    },
+    {
+      "item_id": "F012",
+      "item_name": "整颗葡萄/圣女果/蓝莓等圆 small 硬水果",
+      "item_name_en": "Whole grapes / cherry tomatoes / blueberries",
+      "forbidden_age_max_month": 48,
+      "forbidden_age_note": "4岁前需切开食用",
+      "reason": "圆形、光滑、质地较硬的小颗粒食物容易完全堵塞气道，是高窒息风险食物",
+      "risk_type": "safety",
+      "risk_level": "critical",
+      "severity_desc": "高窒息风险",
+      "exception_note": "必须纵向切成四瓣/薄片后食用",
+      "related_symptoms": [
+        "气道梗阻",
+        "窒息"
+      ],
+      "source_rating": "A",
+      "source_refs": [
+        "中华儿科杂志. 儿童意外伤害预防指南",
+        "美国儿科学会(AAP). 儿童窒息预防指南"
+      ]
+    },
+    {
+      "item_id": "F013",
+      "item_name": "果冻/QQ糖/软糖",
+      "item_name_en": "Jelly / gummy candies",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁内禁止",
+      "reason": "质地柔软但极易吸附在气管上，难以咳出，窒息风险极高",
+      "risk_type": "safety",
+      "risk_level": "critical",
+      "severity_desc": "极高窒息风险",
+      "exception_note": "无例外",
+      "related_symptoms": [
+        "气道梗阻",
+        "窒息"
+      ],
+      "source_rating": "A",
+      "source_refs": [
+        "中华儿科杂志. 儿童意外伤害预防指南"
+      ]
+    },
+    {
+      "item_id": "F014",
+      "item_name": "功能性饮料/能量饮料",
+      "item_name_en": "Energy drinks / functional beverages",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁内不建议",
+      "reason": "含有咖啡因、牛磺酸、高糖等成分，对婴幼儿心血管和神经系统有不良影响",
+      "risk_type": "health",
+      "risk_level": "high",
+      "severity_desc": "心血管/神经刺激",
+      "exception_note": "无例外",
+      "related_symptoms": [
+        "心率加快",
+        "失眠",
+        "焦虑",
+        "胃肠不适"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ]
+    },
+    {
+      "item_id": "F015",
+      "item_name": "腌制/熏制/加工肉制品",
+      "item_name_en": "Pickled / smoked / processed meats",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁内不建议",
+      "reason": "含盐量极高，且可能含有亚硝酸盐等食品添加剂，增加肾脏负担和长期健康风险",
+      "risk_type": "health",
+      "risk_level": "medium",
+      "severity_desc": "高盐/添加剂风险",
+      "exception_note": "应选择新鲜肉类自制",
+      "related_symptoms": [
+        "肾脏负担",
+        "亚硝酸盐中毒风险"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)",
+        "WHO. 加工肉类与癌症风险报告"
+      ]
+    },
+    {
+      "item_id": "F016",
+      "item_name": "整粒豌豆/整粒黄豆等圆 small 硬豆类",
+      "item_name_en": "Whole green peas / whole soybeans",
+      "forbidden_age_max_month": 48,
+      "forbidden_age_note": "4岁前需压碎或煮烂后食用",
+      "reason": "整粒豆类体积小、质地硬、形状圆滑，容易卡在气管造成窒息",
+      "risk_type": "safety",
+      "risk_level": "high",
+      "severity_desc": "窒息风险",
+      "exception_note": "需压碎成泥或煮至软烂后食用",
+      "related_symptoms": [
+        "气道梗阻",
+        "窒息",
+        "呛咳"
+      ],
+      "source_rating": "A",
+      "source_refs": [
+        "中华儿科杂志. 儿童意外伤害预防指南"
+      ]
+    },
+    {
+      "item_id": "F017",
+      "item_name": "木耳/银耳等质地滑韧的菌菇类",
+      "item_name_en": "Wood ear / silver ear fungus",
+      "forbidden_age_max_month": 36,
+      "forbidden_age_note": "3岁前需切碎后食用",
+      "reason": "木耳质地滑韧，容易吸附在咽喉或气管上，难以咳出，有窒息风险",
+      "risk_type": "safety",
+      "risk_level": "medium",
+      "severity_desc": "窒息风险",
+      "exception_note": "必须切碎后食用，不可整片喂食",
+      "related_symptoms": [
+        "气道梗阻",
+        "窒息"
+      ],
+      "source_rating": "A",
+      "source_refs": [
+        "中华儿科杂志. 儿童意外伤害预防指南"
+      ]
+    }
+      ]
+    }
+  ]
+}

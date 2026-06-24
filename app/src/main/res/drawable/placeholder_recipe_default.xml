@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle - Light Green -->
+    <path
+        android:fillColor="#F1F8E9"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0"/>
+
+    <!-- Plate -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeColor="#C8E6C9"
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"/>
+
+    <!-- Inner plate circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeColor="#E8F5E9"
+        android:pathData="M100,100m-60,0a60,60 0,1 1,120 0a60,60 0,1 1,-120 0"/>
+
+    <!-- Center circle -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M100,100m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-60 0"/>
+
+    <!-- Steam lines -->
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M80,50 Q85,40 80,30"/>
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M100,45 Q105,35 100,25"/>
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M120,50 Q125,40 120,30"/>
+
+</vector>

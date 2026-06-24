@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle - Light Blue -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0"/>
+
+    <!-- Fish body -->
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M40,100 Q60,60 120,70 Q160,80 170,100 Q160,120 120,130 Q60,140 40,100 Z"/>
+
+    <!-- Fish tail -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M30,100 L50,80 L50,120 Z"/>
+
+    <!-- Fish eye -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M140,95 A8,8 0 1,1 140,95.1"/>
+
+    <!-- Fish scales pattern -->
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#64B5F6"
+        android:pathData="M70,85 Q80,100 70,115"/>
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#64B5F6"
+        android:pathData="M95,82 Q105,100 95,118"/>
+    <path
+        android:strokeWidth="1.5"
+        android:strokeColor="#64B5F6"
+        android:pathData="M120,80 Q130,100 120,120"/>
+
+</vector>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle - Light Orange -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0"/>
+
+    <!-- Tofu block -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:strokeWidth="2"
+        android:strokeColor="#FFE082"
+        android:pathData="M50,70 L150,70 L150,140 L50,140 Z"/>
+
+    <!-- Tofu surface lines -->
+    <path
+        android:strokeWidth="1"
+        android:strokeColor="#FFE082"
+        android:pathData="M50,95 L150,95"/>
+    <path
+        android:strokeWidth="1"
+        android:strokeColor="#FFE082"
+        android:pathData="M50,120 L150,120"/>
+
+    <!-- Garnish - green onion -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M60,60 Q65,50 70,60 Q65,65 60,60 Z"/>
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M90,55 Q95,45 100,55 Q95,60 90,55 Z"/>
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M125,58 Q130,48 135,58 Q130,63 125,58 Z"/>
+
+</vector>

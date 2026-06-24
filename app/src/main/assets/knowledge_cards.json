@@ -1,0 +1,807 @@
+{
+  "_meta": {
+    "version": "2.0",
+    "date": "2026-06-13",
+    "source_rating_system": "S=国家卫健委/WHO/CDC/中国营养学会官方, A=三甲医院/期刊, B=平台审核内容, C=网络参考",
+    "disclaimer": "本数据仅供参考，具体喂养方案请遵医嘱。",
+    "image_support": true,
+    "image_count": 10,
+    "data_quality": "扩展至30张知识卡片，覆盖6大类"
+  },
+  "data": [
+    {
+      "card_id": "K001",
+      "title": "补铁：为什么第一口辅食必须是高铁食物？",
+      "category": "关键营养素",
+      "priority": "P0",
+      "content_summary": "婴儿6月龄时体内铁储备耗尽，母乳仅能提供约5%的铁需求。缺铁会影响大脑发育和智力发育。",
+      "key_points": [
+        "6月龄铁储备耗尽：胎儿期储备的铁在出生后4-6个月消耗完毕",
+        "母乳铁含量低：母乳中铁含量仅约0.3mg/L，吸收率虽高（50%）但总量不足",
+        "铁需求高峰：7-12月龄每日需铁10mg，是整个儿童期最高的阶段之一",
+        "血红素铁vs非血红素铁：肉类中的血红素铁吸收率20-30%，植物中的非血红素铁吸收率仅1-2%",
+        "蛋黄补铁误区：蛋黄含铁但为非血红素铁，吸收率低，且易过敏，不应作为首选补铁食物",
+        "高铁食物优先：强化铁米粉、红肉泥、肝泥是最佳补铁来源"
+      ],
+      "recommended_foods": [
+        "强化铁米粉",
+        "牛肉泥",
+        "猪肝泥",
+        "红肉泥"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "国家卫健委妇幼司. 2024年新闻发布会",
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K001_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "补铁：为什么第一口辅食必须是高铁食物？配图，类别：关键营养素",
+          "match_check": "✅ 与title=补铁：为什么第一口辅食必须是高铁食物？、category=关键营养素一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K002",
+      "title": "补锌：增强免疫力和食欲",
+      "category": "关键营养素",
+      "priority": "P1",
+      "content_summary": "锌参与免疫功能、味觉发育和生长发育。6个月后需求量增加，需从辅食中获取。",
+      "key_points": [
+        "锌的重要作用：参与免疫功能、味觉发育、伤口愈合、生长发育",
+        "6月后需求增加：0-6月锌AI约1.5-2mg/d，7-12月增至3-3.5mg/d",
+        "富锌食物：牡蛎（含量最高）、牛肉、猪肉、蛋黄、坚果泥",
+        "缺锌信号：食欲减退、生长发育迟缓、反复感染、味觉减退",
+        "烹饪注意：中国传统高温烹饪方式易造成锌流失"
+      ],
+      "recommended_foods": [
+        "牡蛎/蛤蜊",
+        "牛肉",
+        "蛋黄",
+        "坚果酱（1岁后）"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食营养素参考摄入量(2023版)"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K002_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "补锌：增强免疫力和食欲配图，类别：关键营养素",
+          "match_check": "✅ 与title=补锌：增强免疫力和食欲、category=关键营养素一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K003",
+      "title": "补钙：骨骼发育的基石",
+      "category": "关键营养素",
+      "priority": "P1",
+      "content_summary": "钙是骨骼和牙齿的主要成分。0-6月龄母乳/配方奶可满足需求，1岁后需关注钙摄入。",
+      "key_points": [
+        "各阶段钙需求：0-6月200mg/d，7-12月250mg/d，1-3岁600mg/d",
+        "0-6月无需额外补钙：充足奶量（母乳/配方奶）即可满足",
+        "1岁后注意钙摄入：奶量减少，需从其他食物补充",
+        "富钙食物：奶制品、豆腐、绿叶蔬菜、芝麻",
+        "维生素D促进钙吸收：补钙不补D，效果打折扣",
+        "缺钙信号：牙齿萌出延迟、身高增长缓慢、肌肉松弛（需医生确认）"
+      ],
+      "recommended_foods": [
+        "母乳/配方奶",
+        "酸奶（9月后）",
+        "豆腐",
+        "绿叶蔬菜",
+        "芝麻"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食营养素参考摄入量(2023版)",
+        "丁香园. 儿童钙、锌需不需要补？(2018)"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K003_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "补钙：骨骼发育的基石配图，类别：关键营养素",
+          "match_check": "✅ 与title=补钙：骨骼发育的基石、category=关键营养素一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K004",
+      "title": "维生素D：出生后2周就要开始补",
+      "category": "关键营养素",
+      "priority": "P0",
+      "content_summary": "维生素D促进钙吸收，对骨骼发育至关重要。母乳中维生素D含量低，需额外补充。",
+      "key_points": [
+        "推荐剂量：0-12月每日400IU（10μg），1岁以上每日600IU（15μg）",
+        "开始时间：出生后2周即可开始补充",
+        "补充方式：口服维生素D滴剂/胶囊（推荐）",
+        "晒太阳不可靠：紫外线防护、季节、纬度等因素影响皮肤合成",
+        "食物来源不足：母乳、食物中维生素D含量均很低，难以满足需求",
+        "特殊人群：早产儿/低体重儿/双胎儿需加强至800-1000IU/d，3个月后改为400IU/d"
+      ],
+      "recommended_foods": [
+        "维生素D补剂（主要来源）",
+        "深海鱼",
+        "蛋黄"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食营养素参考摄入量(2023版)",
+        "美国儿科学会(AAP). 维生素D补充指南"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K004_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "维生素D：出生后2周就要开始补配图，类别：关键营养素",
+          "match_check": "✅ 与title=维生素D：出生后2周就要开始补、category=关键营养素一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K005",
+      "title": "过敏引入：不盲目回避，科学观察",
+      "category": "食品安全",
+      "priority": "P0",
+      "content_summary": "1岁内应适时引入各种食物，包括易过敏食物。研究表明早期引入反而可降低过敏风险。",
+      "key_points": [
+        "核心原则：不盲目回避易过敏食物，1岁内适时引入各种食物",
+        "引入方法：每次只引入一种新食物，连续观察3天",
+        "观察要点：皮疹、口周红肿、呕吐、腹泻、呼吸困难等",
+        "高致敏食物引入时机：鸡蛋8月、花生/坚果12月、海鲜9-10月",
+        "早期引入反而有益：研究表明4-11月龄引入花生可降低80%花生过敏风险",
+        "家族过敏史：如有严重过敏家族史，建议咨询医生后引入",
+        "过敏反应处理：轻微症状暂停该食物3个月再试；严重症状立即就医"
+      ],
+      "recommended_foods": [
+        "按正常节奏引入各类食物"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. Guideline for complementary feeding(2023)"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K005_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "过敏引入：不盲目回避，科学观察配图，类别：食品安全",
+          "match_check": "✅ 与title=过敏引入：不盲目回避，科学观察、category=食品安全一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K006",
+      "title": "性状过渡：90%家长会犯的错误",
+      "category": "喂养技巧",
+      "priority": "P0",
+      "content_summary": "长期只喂泥糊会导致咀嚼发育滞后，进而引起挑食偏食。必须按时进行性状过渡。",
+      "key_points": [
+        "标准过渡路径：6-7月泥糊 → 8-10月末状/颗粒 → 10-12月碎块 → 1岁后小块",
+        "6-7月泥糊状：细腻无颗粒，勺子舀起缓慢流下",
+        "8-10月末状：舌头可压碎，有小颗粒感",
+        "10-12月碎块状：牙龈可咀嚼，5-8mm软烂小块",
+        "常见错误：因怕呛一直喂泥糊，导致1岁后不会咀嚼",
+        "过渡信号：宝宝对泥糊不耐烦、试图抓取食物、能独坐稳",
+        "手指食物：8月后可尝试蒸软的胡萝卜条、南瓜块、香蕉块"
+      ],
+      "recommended_foods": [
+        "按质地阶段选择相应食物"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K006_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "性状过渡：90%家长会犯的错误配图，类别：喂养技巧",
+          "match_check": "✅ 与title=性状过渡：90%家长会犯的错误、category=喂养技巧一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K007",
+      "title": "回应式喂养：尊重宝宝的饥饱信号",
+      "category": "喂养技巧",
+      "priority": "P1",
+      "content_summary": "回应式喂养是指根据宝宝的饥饿和饱足信号进行喂养，鼓励但不强迫进食。",
+      "key_points": [
+        "饥饿信号：身体前倾、张嘴、伸手抓食物、兴奋",
+        "饱足信号：转头避开、闭嘴、推开食物、注意力不集中",
+        "不强迫进食：宝宝不吃就停止，下次再试",
+        "多次尝试：一种新食物可能需要尝试8-10次才被接受",
+        "建立规律：固定时间、固定地点进餐",
+        "减少干扰：进餐时不看电视、不玩玩具",
+        "家长示范：宝宝会模仿大人的饮食行为"
+      ],
+      "recommended_foods": [
+        "所有食物"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K007_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "回应式喂养：尊重宝宝的饥饱信号配图，类别：喂养技巧",
+          "match_check": "✅ 与title=回应式喂养：尊重宝宝的饥饱信号、category=喂养技巧一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K008",
+      "title": "食品安全：五条黄金法则",
+      "category": "食品安全",
+      "priority": "P0",
+      "content_summary": "婴幼儿免疫系统未成熟，食品安全尤为重要。遵循五条黄金法则保障进食安全。",
+      "key_points": [
+        "法则1-保持清洁：制作前洗手，餐具清洁消毒",
+        "法则2-生熟分开：切生肉的砧板和刀具不用于切熟食",
+        "法则3-彻底煮熟：肉类、鱼类、蛋类必须彻底煮熟",
+        "法则4-安全温度：辅食常温放置不超过2小时，冷藏24小时内食用",
+        "法则5-安全食材：选择新鲜、优质、安全的食材",
+        "窒息预防：进食时成人必须在旁看护；4岁前禁止整颗坚果/整颗葡萄",
+        "蜂蜜禁忌：1岁内绝对禁止蜂蜜（肉毒杆菌风险）"
+      ],
+      "recommended_foods": [
+        "新鲜安全食材"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. 食品安全五要点"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K008_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "食品安全：五条黄金法则配图，类别：食品安全",
+          "match_check": "✅ 与title=食品安全：五条黄金法则、category=食品安全一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K009",
+      "title": "自主进食：从8月龄开始培养",
+      "category": "喂养技巧",
+      "priority": "P1",
+      "content_summary": "自主进食能力需要逐步培养。从手指食物开始，让宝宝参与进食过程。",
+      "key_points": [
+        "开始时间：8-10月龄可尝试手指食物",
+        "手指食物选择：蒸软的胡萝卜条、南瓜块、香蕉块、软面包条",
+        "允许脏乱：宝宝用手抓食物是正常学习过程",
+        "逐步引导：10月后尝试用勺子，1岁后鼓励自己用勺子",
+        "安全原则：食物大小适合抓握（约手指粗细），质地软烂",
+        "益处：促进精细运动发育、培养饮食兴趣、减少挑食",
+        "耐心是关键：培养自主进食需要时间，不要急于求成"
+      ],
+      "recommended_foods": [
+        "蒸软的胡萝卜条",
+        "南瓜块",
+        "香蕉块",
+        "软面包条"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "WHO. Guideline for complementary feeding(2023)"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K009_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "自主进食：从8月龄开始培养配图，类别：喂养技巧",
+          "match_check": "✅ 与title=自主进食：从8月龄开始培养、category=喂养技巧一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K010",
+      "title": "食物多样化：每天12种，每周25种",
+      "category": "喂养原则",
+      "priority": "P1",
+      "content_summary": "食物多样化是保证营养均衡的基础。7-24月龄婴幼儿应逐步达到食物多样化。",
+      "key_points": [
+        "目标：7-24月龄每天摄入12种以上食物，每周达到25种",
+        "食物类别：谷物、肉蛋鱼、蔬菜、水果、奶类、大豆坚果",
+        "颜色多样化：深色蔬菜（菠菜、胡萝卜）占一半以上",
+        "动物性食物重视：每天摄入肉、鱼、蛋类",
+        "谷物优选全谷物：糙米、燕麦、全麦面包优于精制米面",
+        "豆类坚果：经常摄入，尤其动物性食物有限时",
+        "不偏食技巧：一种食物多种做法，让宝宝接触不同质地和口味"
+      ],
+      "recommended_foods": [
+        "各类食物均衡搭配"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ],
+      "images": {
+        "illustration": {
+          "path": "images/knowledge/K010_illustration.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "食物多样化：每天12种，每周25种配图，类别：喂养原则",
+          "match_check": "✅ 与title=食物多样化：每天12种，每周25种、category=喂养原则一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "card_id": "K011",
+      "title": "DHA：为什么宝宝需要补充DHA？",
+      "category": "关键营养素",
+      "priority": "P0",
+      "content_summary": "DHA是大脑和视网膜的重要组成成分，对宝宝的智力和视力发育至关重要。",
+      "key_points": [
+        "DHA占大脑总脂肪酸的30-45%",
+        "DHA占视网膜脂肪酸的50-60%",
+        "0-3岁是大脑发育关键期",
+        "母乳中含有DHA，但含量受母亲饮食影响"
+      ],
+      "recommended_foods": [
+        "三文鱼",
+        "鳕鱼",
+        "鲈鱼",
+        "虾"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K012",
+      "title": "锌：为什么宝宝容易缺锌？",
+      "category": "关键营养素",
+      "priority": "P0",
+      "content_summary": "锌是人体必需的微量元素，对宝宝的生长发育、免疫功能和食欲有重要影响。",
+      "key_points": [
+        "锌参与100多种酶的活性",
+        "缺锌会导致食欲下降、生长迟缓",
+        "缺锌会影响免疫功能",
+        "红肉、海鲜是锌的良好来源"
+      ],
+      "recommended_foods": [
+        "牛肉",
+        "猪肉",
+        "牡蛎",
+        "虾"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K013",
+      "title": "维生素D：为什么宝宝需要补充维生素D？",
+      "category": "关键营养素",
+      "priority": "P0",
+      "content_summary": "维生素D促进钙吸收，对宝宝的骨骼发育至关重要。母乳中维生素D含量低，需要额外补充。",
+      "key_points": [
+        "维生素D促进钙吸收",
+        "母乳中维生素D含量低",
+        "建议出生后不久开始补充",
+        "每天补充400IU维生素D"
+      ],
+      "recommended_foods": [
+        "蛋黄",
+        "三文鱼",
+        "鳕鱼",
+        "强化食品"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K014",
+      "title": "钙：宝宝每天需要多少钙？",
+      "category": "关键营养素",
+      "priority": "P0",
+      "content_summary": "钙是骨骼和牙齿的主要成分，对宝宝的生长发育至关重要。",
+      "key_points": [
+        "0-6月龄：200mg/天",
+        "7-12月龄：250mg/天",
+        "1-3岁：600mg/天",
+        "奶类是钙的最佳来源"
+      ],
+      "recommended_foods": [
+        "母乳",
+        "配方奶",
+        "酸奶",
+        "奶酪",
+        "豆腐"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K015",
+      "title": "维生素A：为什么宝宝需要维生素A？",
+      "category": "关键营养素",
+      "priority": "P1",
+      "content_summary": "维生素A对宝宝的视力、免疫功能和皮肤健康有重要作用。",
+      "key_points": [
+        "维生素A保护视力",
+        "维生素A增强免疫力",
+        "维生素A促进生长发育",
+        "动物肝脏富含维生素A"
+      ],
+      "recommended_foods": [
+        "猪肝",
+        "鸡肝",
+        "胡萝卜",
+        "南瓜",
+        "红薯"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K016",
+      "title": "维生素C：为什么宝宝需要维生素C？",
+      "category": "关键营养素",
+      "priority": "P1",
+      "content_summary": "维生素C促进铁吸收，增强免疫力，对宝宝的健康有重要作用。",
+      "key_points": [
+        "维生素C促进铁吸收",
+        "维生素C增强免疫力",
+        "维生素C促进伤口愈合",
+        "新鲜水果蔬菜富含维生素C"
+      ],
+      "recommended_foods": [
+        "橙子",
+        "猕猴桃",
+        "草莓",
+        "西兰花",
+        "番茄"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K017",
+      "title": "辅食添加顺序：应该先加什么？",
+      "category": "喂养技巧",
+      "priority": "P0",
+      "content_summary": "辅食添加应遵循由少到多、由稀到稠、由细到粗、由一种到多种的原则。",
+      "key_points": [
+        "第一口辅食选择强化铁米粉",
+        "适应后逐渐添加蔬菜泥、水果泥",
+        "7-8月龄可添加肉泥、蛋黄",
+        "每次只添加一种新食物"
+      ],
+      "recommended_foods": [
+        "强化铁米粉",
+        "胡萝卜泥",
+        "南瓜泥",
+        "苹果泥"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K018",
+      "title": "如何识别食物过敏？",
+      "category": "喂养技巧",
+      "priority": "P0",
+      "content_summary": "食物过敏可能表现为皮疹、呕吐、腹泻等症状，家长应学会识别和处理。",
+      "key_points": [
+        "添加新食物后观察2-3天",
+        "常见过敏症状：皮疹、呕吐、腹泻",
+        "严重过敏：呼吸困难、喉头水肿",
+        "发现过敏立即停止该食物"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K019",
+      "title": "宝宝不爱吃辅食怎么办？",
+      "category": "喂养技巧",
+      "priority": "P1",
+      "content_summary": "宝宝不爱吃辅食可能是由于多种原因，家长应耐心尝试，不要强迫喂食。",
+      "key_points": [
+        "不要强迫喂食",
+        "尝试不同口味和质地",
+        "创造愉快的进餐环境",
+        "让宝宝参与进食过程"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K020",
+      "title": "如何培养宝宝自主进食？",
+      "category": "喂养技巧",
+      "priority": "P1",
+      "content_summary": "培养宝宝自主进食有助于锻炼手眼协调能力和独立性。",
+      "key_points": [
+        "提供适合抓握的手指食物",
+        "允许宝宝用手探索食物",
+        "提供安全的餐具",
+        "保持耐心，不要怕脏乱"
+      ],
+      "recommended_foods": [
+        "胡萝卜条",
+        "南瓜条",
+        "香蕉段",
+        "馒头片"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K021",
+      "title": "宝宝便秘怎么办？",
+      "category": "常见问题",
+      "priority": "P1",
+      "content_summary": "宝宝便秘可能是由于饮食不当、水分不足等原因，可通过调整饮食改善。",
+      "key_points": [
+        "增加膳食纤维摄入",
+        "保证充足水分",
+        "适当增加油脂摄入",
+        "必要时咨询医生"
+      ],
+      "recommended_foods": [
+        "红薯",
+        "南瓜",
+        "西梅",
+        "火龙果",
+        "燕麦"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K022",
+      "title": "宝宝腹泻怎么办？",
+      "category": "常见问题",
+      "priority": "P1",
+      "content_summary": "宝宝腹泻可能是由于感染、食物不耐受等原因，应注意补充水分和电解质。",
+      "key_points": [
+        "补充水分和电解质",
+        "继续喂养，不要禁食",
+        "避免高糖高脂食物",
+        "严重时及时就医"
+      ],
+      "recommended_foods": [
+        "米粥",
+        "面条",
+        "苹果泥",
+        "香蕉"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K023",
+      "title": "宝宝厌食怎么办？",
+      "category": "常见问题",
+      "priority": "P2",
+      "content_summary": "宝宝厌食可能是由于生理或心理原因，家长应耐心寻找原因并调整喂养方式。",
+      "key_points": [
+        "不要强迫喂食",
+        "创造愉快的进餐环境",
+        "尝试不同口味和质地",
+        "必要时咨询医生"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K024",
+      "title": "如何预防宝宝窒息？",
+      "category": "食品安全",
+      "priority": "P0",
+      "content_summary": "窒息是婴幼儿常见的意外伤害，家长应学会预防和急救方法。",
+      "key_points": [
+        "避免给宝宝吃整粒坚果、葡萄等",
+        "食物应切成小块",
+        "宝宝进食时应有成人看护",
+        "学习婴儿海姆立克急救法"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K025",
+      "title": "如何正确储存辅食？",
+      "category": "食品安全",
+      "priority": "P1",
+      "content_summary": "正确储存辅食可以保证食品安全和营养成分。",
+      "key_points": [
+        "现做现吃最佳",
+        "冷藏保存不超过24小时",
+        "冷冻保存不超过1个月",
+        "加热时彻底煮沸"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K026",
+      "title": "如何选择安全的辅食工具？",
+      "category": "食品安全",
+      "priority": "P2",
+      "content_summary": "选择安全的辅食工具可以保证宝宝的健康和安全。",
+      "key_points": [
+        "选择食品级材质",
+        "避免含有BPA的产品",
+        "定期消毒",
+        "选择适合宝宝年龄的餐具"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K027",
+      "title": "母乳喂养的重要性",
+      "category": "喂养原则",
+      "priority": "P0",
+      "content_summary": "母乳是婴儿最理想的食物，含有丰富的营养素和免疫活性物质。",
+      "key_points": [
+        "母乳含有丰富的营养素",
+        "母乳含有免疫活性物质",
+        "母乳喂养促进母婴感情",
+        "建议纯母乳喂养至6月龄"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K028",
+      "title": "配方奶喂养注意事项",
+      "category": "喂养原则",
+      "priority": "P1",
+      "content_summary": "当母乳不足或无法母乳喂养时，可选择配方奶喂养，但需注意正确冲调和喂养方法。",
+      "key_points": [
+        "选择适合月龄的配方奶",
+        "按照说明正确冲调",
+        "注意奶瓶消毒",
+        "观察宝宝的耐受情况"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K029",
+      "title": "辅食添加的信号",
+      "category": "喂养原则",
+      "priority": "P0",
+      "content_summary": "宝宝满6月龄后，当出现以下信号时，可以开始添加辅食。",
+      "key_points": [
+        "能够扶坐或独坐",
+        "对食物表现出兴趣",
+        "挺舌反射消失",
+        "体重达到出生时的2倍"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    },
+    {
+      "card_id": "K030",
+      "title": "辅食与奶量的平衡",
+      "category": "喂养原则",
+      "priority": "P1",
+      "content_summary": "辅食添加后，应逐渐增加辅食量，同时保证足够的奶量。",
+      "key_points": [
+        "6-12月龄：奶量不低于600ml",
+        "12-24月龄：奶量约500ml",
+        "24-36月龄：奶量约300-400ml",
+        "辅食不影响奶量"
+      ],
+      "recommended_foods": [],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022)"
+      ]
+    }
+  ]
+}

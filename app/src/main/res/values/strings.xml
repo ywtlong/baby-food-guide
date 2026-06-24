@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">婴儿辅食</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_recipe">食谱</string>
+    <string name="tab_query">查询</string>
+    <string name="tab_record">记录</string>
+    <string name="tab_profile">我的</string>
+
+    <string name="baby_months">宝宝%d个月</string>
+    <string name="today_recommend">今日推荐</string>
+    <string name="monthly_milestone">本月里程碑</string>
+    <string name="knowledge_cards">育儿知识</string>
+
+    <string name="search_hint">搜索食材或食谱</string>
+    <string name="category_all">全部</string>
+    <string name="category_cereal">谷物</string>
+    <string name="category_vegetable">蔬菜</string>
+    <string name="category_fruit">水果</string>
+    <string name="category_meat">肉类</string>
+    <string name="category_egg">蛋类</string>
+    <string name="category_fish">鱼类</string>
+
+    <string name="texture_t1">泥糊</string>
+    <string name="texture_t2">碎末</string>
+    <string name="texture_t3">小颗粒</string>
+    <string name="texture_t4">大颗粒</string>
+    <string name="texture_t5">块状</string>
+
+    <string name="allergen_none">无过敏风险</string>
+    <string name="allergen_low">低过敏风险</string>
+    <string name="allergen_medium">中过敏风险</string>
+    <string name="allergen_high">高过敏风险</string>
+
+    <string name="reaction_normal">正常</string>
+    <string name="reaction_rash">皮疹</string>
+    <string name="reaction_diarrhea">腹泻</string>
+    <string name="reaction_vomiting">呕吐</string>
+    <string name="reaction_other">其他</string>
+
+    <string name="add_record">添加记录</string>
+    <string name="edit_profile">编辑资料</string>
+    <string name="settings">设置</string>
+    <string name="export_data">导出数据</string>
+
+    <string name="prep_time">准备时间</string>
+    <string name="cook_time">烹饪时间</string>
+    <string name="minutes">%d分钟</string>
+    <string name="ingredients">食材</string>
+    <string name="steps">步骤</string>
+    <string name="nutrition_tip">营养提示</string>
+
+    <string name="suitable_month">适合%d-%d个月</string>
+    <string name="intro_month">建议引入月龄：%d个月</string>
+    <string name="iron_content">铁：%.1fmg/100g</string>
+    <string name="zinc_content">锌：%.1fmg/100g</string>
+    <string name="calcium_content">钙：%.1fmg/100g</string>
+    <string name="protein_content">蛋白：%.1fg/100g</string>
+</resources>

@@ -1,0 +1,326 @@
+{
+  "_meta": {
+    "version": "1.1",
+    "date": "2026-06-13",
+    "source_rating_system": "S=国家卫健委/WHO/CDC/中国营养学会官方, A=三甲医院/期刊, B=平台审核内容, C=网络参考",
+    "disclaimer": "本数据仅供参考，具体喂养方案请遵医嘱。",
+    "image_support": true,
+    "image_count": 10
+  },
+  "data": [
+    {
+      "stage_id": "T1",
+      "stage_name": "泥糊状",
+      "stage_name_en": "Puree",
+      "month_range": "6-7月龄",
+      "month_range_en": "6-7 months",
+      "particle_size_mm": "<1",
+      "softness_desc": "非常软烂，勺子舀起后缓慢流下，无明显颗粒感",
+      "judgment_method": "用勺子舀起，食物应能顺滑流下；舌头可轻松压碎；无需咀嚼即可吞咽",
+      "example_foods": [
+        "强化铁米粉糊",
+        "肉泥",
+        "肝泥",
+        "胡萝卜泥",
+        "南瓜泥",
+        "土豆泥",
+        "苹果泥",
+        "香蕉泥"
+      ],
+      "prep_methods": [
+        "蒸/煮后研磨成泥",
+        "使用辅食机/料理棒打至细腻无颗粒",
+        "可加少量温水/母乳/配方奶调稀"
+      ],
+      "progression_criteria": [
+        "能顺利吞咽泥糊不呛咳",
+        "对勺子喂食配合良好",
+        "挺舌反射消失"
+      ],
+      "common_mistakes": [
+        "质地过稠导致吞咽困难",
+        "质地过稀导致营养密度不足",
+        "含有未打碎的小颗粒"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ],
+      "images": {
+        "reference": {
+          "path": "images/texture/T1_reference.webp",
+          "source": "待获取（中国居民膳食指南配图）",
+          "source_url": "dg.cnsoc.org",
+          "source_rating": "S",
+          "description": "泥糊状质地参考图：非常软烂，勺子舀起后缓慢流下，无明显颗粒感",
+          "match_check": "✅ 与stage_name=泥糊状、softness_desc=非常软烂，勺子舀起后缓慢流下，无明显颗粒感一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "comparison": {
+          "path": "images/texture/T1_comparison.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "泥糊状（6-7月龄）与其他阶段对比图",
+          "match_check": "✅ 与month_range=6-7月龄一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "stage_id": "T2",
+      "stage_name": "末状/小颗粒",
+      "stage_name_en": "Minced/Small particles",
+      "month_range": "8-10月龄",
+      "month_range_en": "8-10 months",
+      "particle_size_mm": "1-3",
+      "softness_desc": "软烂末状，舌头可压碎，有明显颗粒感但不粗糙",
+      "judgment_method": "用勺子舀起，食物能成团但不成块；舌头可在口腔内将食物压碎；无需牙齿即可处理",
+      "example_foods": [
+        "蛋黄末（从1/4个开始）",
+        "肉末粥",
+        "烂面条（剪碎）",
+        "蔬菜末（菠菜末、西兰花末）",
+        "豆腐泥",
+        "水果末（苹果末、梨末）"
+      ],
+      "prep_methods": [
+        "食材切碎后再蒸煮至软烂",
+        "粥类煮至米粒开花",
+        "面条煮至软烂后剪成小段"
+      ],
+      "progression_criteria": [
+        "能处理带小颗粒的食物不呛咳",
+        "开始尝试用手抓取食物",
+        "对泥糊表现出不耐烦"
+      ],
+      "common_mistakes": [
+        "颗粒过大导致呛咳",
+        "食物过硬无法舌压",
+        "长期停留在泥糊阶段"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ],
+      "images": {
+        "reference": {
+          "path": "images/texture/T2_reference.webp",
+          "source": "待获取（中国居民膳食指南配图）",
+          "source_url": "dg.cnsoc.org",
+          "source_rating": "S",
+          "description": "末状/小颗粒质地参考图：软烂末状，舌头可压碎，有明显颗粒感但不粗糙",
+          "match_check": "✅ 与stage_name=末状/小颗粒、softness_desc=软烂末状，舌头可压碎，有明显颗粒感但不粗糙一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "comparison": {
+          "path": "images/texture/T2_comparison.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "末状/小颗粒（8-10月龄）与其他阶段对比图",
+          "match_check": "✅ 与month_range=8-10月龄一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "stage_id": "T3",
+      "stage_name": "碎块状",
+      "stage_name_en": "Soft lumps",
+      "month_range": "10-12月龄",
+      "month_range_en": "10-12 months",
+      "particle_size_mm": "5-8",
+      "softness_desc": "软烂小块，可用牙龈咀嚼，一捏即碎",
+      "judgment_method": "用手指轻捏可压碎；牙龈可咀嚼碎裂；口腔内可形成食团后吞咽",
+      "example_foods": [
+        "软烂碎肉",
+        "碎鱼（去刺）",
+        "全蛋羹/碎蛋",
+        "软烂米饭",
+        "小馄饨/小饺子",
+        "煮软的蔬菜块",
+        "蒸软的胡萝卜条（手指食物）",
+        "香蕉块"
+      ],
+      "prep_methods": [
+        "食材切成5-8mm小块后蒸煮至软烂",
+        "肉类需去筋膜，炖至软烂",
+        "蔬菜蒸煮至筷子可轻松插入"
+      ],
+      "progression_criteria": [
+        "能咀嚼软烂碎块",
+        "能用手抓握食物送入口中",
+        "出现自主进食意愿"
+      ],
+      "common_mistakes": [
+        "块太大导致窒息风险",
+        "食物不够软烂无法咀嚼",
+        "仍只喂泥糊（90%家长常犯错误）"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ],
+      "images": {
+        "reference": {
+          "path": "images/texture/T3_reference.webp",
+          "source": "待获取（中国居民膳食指南配图）",
+          "source_url": "dg.cnsoc.org",
+          "source_rating": "S",
+          "description": "碎块状质地参考图：软烂小块，可用牙龈咀嚼，一捏即碎",
+          "match_check": "✅ 与stage_name=碎块状、softness_desc=软烂小块，可用牙龈咀嚼，一捏即碎一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "comparison": {
+          "path": "images/texture/T3_comparison.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "碎块状（10-12月龄）与其他阶段对比图",
+          "match_check": "✅ 与month_range=10-12月龄一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "stage_id": "T4",
+      "stage_name": "小块状/软烂家庭食物",
+      "stage_name_en": "Small soft pieces",
+      "month_range": "13-24月龄",
+      "month_range_en": "13-24 months",
+      "particle_size_mm": "10-15",
+      "softness_desc": "小块状软烂食物，可用牙齿咀嚼，大小适合抓握",
+      "judgment_method": "牙齿可轻松咬断；咀嚼几下可吞咽；手指抓握方便",
+      "example_foods": [
+        "小块软烂肉",
+        "小块鱼（去刺）",
+        "炒蛋/煮蛋块",
+        "软烂米饭/小份面条",
+        "煮软的蔬菜条/块",
+        "水果条/块",
+        "软面包/馒头块"
+      ],
+      "prep_methods": [
+        "食材切成适合抓握的小块",
+        "肉类炖煮至软烂或制成肉丸",
+        "蔬菜保持一定形状但蒸煮至软"
+      ],
+      "progression_criteria": [
+        "能用勺子尝试自主进食",
+        "咀嚼能力明显增强",
+        "能接受家庭膳食"
+      ],
+      "common_mistakes": [
+        "食物过硬或过韧",
+        "调味过重（盐/糖过量）",
+        "忽视自主进食能力培养"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国营养学会. 中国居民膳食指南(2022) 学龄前儿童膳食指南"
+      ],
+      "images": {
+        "reference": {
+          "path": "images/texture/T4_reference.webp",
+          "source": "待获取（中国居民膳食指南配图）",
+          "source_url": "dg.cnsoc.org",
+          "source_rating": "S",
+          "description": "小块状/软烂家庭食物质地参考图：小块状软烂食物，可用牙齿咀嚼，大小适合抓握",
+          "match_check": "✅ 与stage_name=小块状/软烂家庭食物、softness_desc=小块状软烂食物，可用牙齿咀嚼，大小适合抓握一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "comparison": {
+          "path": "images/texture/T4_comparison.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "小块状/软烂家庭食物（13-24月龄）与其他阶段对比图",
+          "match_check": "✅ 与month_range=13-24月龄一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "stage_id": "T5",
+      "stage_name": "正常家庭食物（切小块）",
+      "stage_name_en": "Family food (cut small)",
+      "month_range": "25-36月龄",
+      "month_range_en": "25-36 months",
+      "particle_size_mm": "15-20",
+      "softness_desc": "与成人食物质地相同，但需切成小块，避免过硬/过韧",
+      "judgment_method": "能使用餐具进食；咀嚼能力与成人接近；可处理大多数家庭食物",
+      "example_foods": [
+        "家庭炒菜（切小块）",
+        "米饭/面条/饺子",
+        "煮蛋/炒蛋",
+        "各类肉类（切小块）",
+        "大部分蔬菜水果",
+        "坚果酱/坚果碎"
+      ],
+      "prep_methods": [
+        "家庭食物切小块即可",
+        "避免过硬/过韧/过滑的食物",
+        "调味清淡（少盐少糖）"
+      ],
+      "progression_criteria": [
+        "能熟练使用勺子/叉子",
+        "咀嚼能力接近成人",
+        "能与家人共餐"
+      ],
+      "common_mistakes": [
+        "给整颗坚果/硬糖等高窒息风险食物",
+        "食物调味过重",
+        "忽视餐桌礼仪培养"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 学龄前儿童膳食指南"
+      ],
+      "images": {
+        "reference": {
+          "path": "images/texture/T5_reference.webp",
+          "source": "待获取（中国居民膳食指南配图）",
+          "source_url": "dg.cnsoc.org",
+          "source_rating": "S",
+          "description": "正常家庭食物（切小块）质地参考图：与成人食物质地相同，但需切成小块，避免过硬/过韧",
+          "match_check": "✅ 与stage_name=正常家庭食物（切小块）、softness_desc=与成人食物质地相同，但需切成小块，避免过硬/过韧一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "comparison": {
+          "path": "images/texture/T5_comparison.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "正常家庭食物（切小块）（25-36月龄）与其他阶段对比图",
+          "match_check": "✅ 与month_range=25-36月龄一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    }
+  ]
+}

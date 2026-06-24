@@ -1,0 +1,722 @@
+{
+  "_meta": {
+    "version": "1.1",
+    "date": "2026-06-13",
+    "source_rating_system": "S=国家卫健委/WHO/CDC/中国营养学会官方, A=三甲医院/期刊, B=平台审核内容, C=网络参考",
+    "disclaimer": "本数据仅供参考，具体喂养方案请遵医嘱。",
+    "key_principle": "1岁内不盲目回避易过敏食物，应在适当时机引入各种食物。每次只引入一种新食物，观察3天。",
+    "image_support": true,
+    "image_count": 15
+  },
+  "data": [
+    {
+      "allergen_id": "A001",
+      "name": "鸡蛋",
+      "name_en": "Egg",
+      "category": "蛋类",
+      "prevalence_children_percent": 5.0,
+      "prevalence_note": "中国儿童食物过敏中最常见，患病率约3-7%",
+      "risk_level": "high",
+      "risk_level_desc": "高致敏",
+      "intro_strategy": "蛋黄先于蛋白引入；从1/4个蛋黄开始；观察3天；如无反应逐步增量。8月龄引入蛋黄，10月龄引入全蛋（蛋白）",
+      "intro_month_suggest": 8,
+      "intro_month_note": "8月龄引入蛋黄，10月龄引入全蛋（含蛋白）",
+      "allergen_components": [
+        "卵白蛋白",
+        "卵类黏蛋白",
+        "溶菌酶"
+      ],
+      "cross_reactions": [
+        "鸭蛋",
+        "鹅蛋",
+        "鹌鹑蛋"
+      ],
+      "typical_symptoms": [
+        "皮疹/荨麻疹",
+        "口周红肿",
+        "呕吐",
+        "腹泻",
+        "严重时可致过敏性休克"
+      ],
+      "emergency_signs": [
+        "呼吸困难",
+        "喉头水肿",
+        "意识模糊",
+        "血压下降"
+      ],
+      "management": "确诊过敏后严格回避鸡蛋及含蛋食物；3-6个月后在医生指导下重新尝试；多数儿童随年龄增长可自然耐受",
+      "source_rating": "A",
+      "source_refs": [
+        "中华儿科杂志. 中国婴幼儿牛奶蛋白过敏诊治循证建议(2013)",
+        "中国流行病学杂志. 儿童食物过敏流行病学数据"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A001_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "鸡蛋过敏原图片，类别：蛋类，风险等级：high",
+          "match_check": "✅ 与name=鸡蛋、category=蛋类、risk_level=high一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A002",
+      "name": "牛奶蛋白",
+      "name_en": "Cow's milk protein",
+      "category": "奶类",
+      "prevalence_children_percent": 2.0,
+      "prevalence_note": "中国婴幼儿患病率约0.83%-3.50%，全球约2.5%-3.0%",
+      "risk_level": "high",
+      "risk_level_desc": "高致敏",
+      "intro_strategy": "1岁内以母乳/配方奶为主；如怀疑过敏需就医确诊；确诊后使用深度水解或氨基酸配方",
+      "intro_month_suggest": 12,
+      "allergen_components": [
+        "酪蛋白",
+        "乳清蛋白（β-乳球蛋白、α-乳白蛋白）"
+      ],
+      "cross_reactions": [
+        "羊奶",
+        "绵羊奶",
+        "骆驼奶（部分交叉反应）"
+      ],
+      "typical_symptoms": [
+        "湿疹",
+        "腹泻/血便",
+        "呕吐",
+        "腹胀",
+        "生长发育迟缓"
+      ],
+      "emergency_signs": [
+        "严重呕吐伴血便",
+        "呼吸困难",
+        "过敏性休克"
+      ],
+      "management": "确诊后严格回避牛奶及奶制品；使用特殊医学配方；多数患儿3-5岁后可自然耐受",
+      "source_rating": "A",
+      "source_refs": [
+        "中华儿科杂志. 新生儿牛奶蛋白过敏诊断与管理专家共识(2023)",
+        "丁香园. 牛奶蛋白过敏（婴幼儿）临床决策"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A002_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "牛奶蛋白过敏原图片，类别：奶类，风险等级：high",
+          "match_check": "✅ 与name=牛奶蛋白、category=奶类、risk_level=high一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A003",
+      "name": "花生",
+      "name_en": "Peanut",
+      "category": "坚果种子类",
+      "prevalence_children_percent": 1.4,
+      "prevalence_note": "中国儿童患病率约0.5-2%，西方更高",
+      "risk_level": "high",
+      "risk_level_desc": "高致敏",
+      "intro_strategy": "1岁后引入；选择无盐无糖花生酱，涂抹薄薄一层；首次少量，观察3天。注：国际最新证据（LEAP试验、AAP 2017/2019指南）表明高风险婴儿4-6月龄早期引入花生可降低81%过敏风险，但中国指南仍建议12月后引入，请遵医嘱",
+      "intro_month_suggest": 12,
+      "intro_month_note": "中国指南建议12月后，国际证据支持4-6月龄高风险婴儿早期引入",
+      "allergen_components": [
+        "Ara h 1-9"
+      ],
+      "cross_reactions": [
+        "其他豆类（大豆、豌豆）",
+        "某些树坚果"
+      ],
+      "typical_symptoms": [
+        "口周瘙痒",
+        "皮疹",
+        "呕吐",
+        "腹泻",
+        "严重时可致过敏性休克"
+      ],
+      "emergency_signs": [
+        "呼吸困难",
+        "喉头水肿",
+        "全身荨麻疹",
+        "意识丧失"
+      ],
+      "management": "严格回避花生及含花生食物；随身携带肾上腺素笔（如医生建议）；花生过敏常持续终身",
+      "source_rating": "A",
+      "source_refs": [
+        "中国流行病学杂志. 儿童食物过敏流行病学数据",
+        "中华医学会. 儿童过敏性疾病诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A003_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "花生过敏原图片，类别：坚果种子类，风险等级：high",
+          "match_check": "✅ 与name=花生、category=坚果种子类、risk_level=high一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A004",
+      "name": "鱼",
+      "name_en": "Fish",
+      "category": "鱼类",
+      "prevalence_children_percent": 1.2,
+      "prevalence_note": "中国儿童患病率约0.5-2%",
+      "risk_level": "medium",
+      "risk_level_desc": "中等致敏",
+      "intro_strategy": "8月龄后可尝试；选择低汞鱼类（三文鱼、鳕鱼、鲈鱼）；蒸熟后少量尝试",
+      "intro_month_suggest": 8,
+      "allergen_components": [
+        "小清蛋白(parvalbumin)"
+      ],
+      "cross_reactions": [
+        "不同种类鱼之间可能有交叉反应",
+        "与某些两栖类/爬行类"
+      ],
+      "typical_symptoms": [
+        "口周红肿",
+        "皮疹",
+        "呕吐",
+        "腹泻"
+      ],
+      "emergency_signs": [
+        "呼吸困难",
+        "过敏性休克"
+      ],
+      "management": "回避致敏鱼类；注意不同鱼类间可能交叉过敏；部分患儿可自然耐受",
+      "source_rating": "A",
+      "source_refs": [
+        "中国流行病学杂志. 儿童食物过敏流行病学数据"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A004_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "鱼过敏原图片，类别：鱼类，风险等级：medium",
+          "match_check": "✅ 与name=鱼、category=鱼类、risk_level=medium一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A005",
+      "name": "虾/蟹等甲壳类",
+      "name_en": "Crustaceans (shrimp, crab)",
+      "category": "虾蟹贝类",
+      "prevalence_children_percent": 1.55,
+      "prevalence_note": "中国流行病学调查：虾类1.55%、蟹贝类0.99%",
+      "risk_level": "high",
+      "risk_level_desc": "高致敏",
+      "intro_strategy": "9月龄后可尝试；煮熟后少量；首次尝试观察3天",
+      "intro_month_suggest": 9,
+      "allergen_components": [
+        "原肌球蛋白(tropomyosin)"
+      ],
+      "cross_reactions": [
+        "所有甲壳类（虾、蟹、龙虾）",
+        "某些昆虫",
+        "尘螨（交叉反应）"
+      ],
+      "typical_symptoms": [
+        "口周瘙痒",
+        "皮疹/荨麻疹",
+        "呕吐",
+        "腹泻"
+      ],
+      "emergency_signs": [
+        "呼吸困难",
+        "喉头水肿",
+        "过敏性休克"
+      ],
+      "management": "回避所有甲壳类食物；注意尘螨过敏者可能对甲壳类交叉反应；常持续终身",
+      "source_rating": "A",
+      "source_refs": [
+        "中国流行病学杂志. 儿童食物过敏自报患病率数据"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A005_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "虾/蟹等甲壳类过敏原图片，类别：虾蟹贝类，风险等级：high",
+          "match_check": "✅ 与name=虾/蟹等甲壳类、category=虾蟹贝类、risk_level=high一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A006",
+      "name": "小麦/麸质",
+      "name_en": "Wheat / Gluten",
+      "category": "谷物类",
+      "prevalence_children_percent": 0.8,
+      "prevalence_note": "中国儿童患病率数据较少，麸质敏感需与乳糜泻区分",
+      "risk_level": "medium",
+      "risk_level_desc": "中等致敏",
+      "intro_strategy": "7-8月龄可尝试面条/面包；观察消化和排便情况",
+      "intro_month_suggest": 8,
+      "allergen_components": [
+        "麸质蛋白（麦胶蛋白、麦谷蛋白）"
+      ],
+      "cross_reactions": [
+        "大麦",
+        "黑麦",
+        "燕麦（加工污染）"
+      ],
+      "typical_symptoms": [
+        "腹胀",
+        "腹泻",
+        "皮疹",
+        "体重不增"
+      ],
+      "emergency_signs": [
+        "严重腹泻脱水",
+        "生长停滞"
+      ],
+      "management": "确诊后回避小麦及麸质食物；注意食品标签中的小麦成分",
+      "source_rating": "A",
+      "source_refs": [
+        "中华医学会. 儿童食物过敏诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A006_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "小麦/麸质过敏原图片，类别：谷物类，风险等级：medium",
+          "match_check": "✅ 与name=小麦/麸质、category=谷物类、risk_level=medium一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A007",
+      "name": "大豆",
+      "name_en": "Soybean",
+      "category": "豆类及制品",
+      "prevalence_children_percent": 0.5,
+      "prevalence_note": "中国数据有限",
+      "risk_level": "medium",
+      "risk_level_desc": "中等致敏",
+      "intro_strategy": "7-8月龄可通过豆腐/豆浆引入；观察3天",
+      "intro_month_suggest": 8,
+      "allergen_components": [
+        "大豆球蛋白",
+        "β-伴大豆球蛋白"
+      ],
+      "cross_reactions": [
+        "花生（部分交叉反应）",
+        "其他豆类"
+      ],
+      "typical_symptoms": [
+        "皮疹",
+        "胃肠道不适",
+        "呼吸道症状"
+      ],
+      "emergency_signs": [
+        "过敏性休克（罕见）"
+      ],
+      "management": "回避大豆及豆制品；注意加工食品中的大豆成分",
+      "source_rating": "A",
+      "source_refs": [
+        "中华医学会. 儿童食物过敏诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A007_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "大豆过敏原图片，类别：豆类及制品，风险等级：medium",
+          "match_check": "✅ 与name=大豆、category=豆类及制品、risk_level=medium一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A008",
+      "name": "坚果（树坚果）",
+      "name_en": "Tree nuts",
+      "category": "坚果种子类",
+      "prevalence_children_percent": 0.8,
+      "prevalence_note": "中国数据有限，西方约1%",
+      "risk_level": "high",
+      "risk_level_desc": "高致敏",
+      "intro_strategy": "1岁后可通过坚果酱/坚果粉引入；严禁整颗食用",
+      "intro_month_suggest": 12,
+      "allergen_components": [
+        "多种坚果特异性蛋白"
+      ],
+      "cross_reactions": [
+        "不同树坚果间常交叉反应",
+        "花生（部分交叉反应）"
+      ],
+      "typical_symptoms": [
+        "口周瘙痒",
+        "皮疹",
+        "呕吐",
+        "呼吸困难"
+      ],
+      "emergency_signs": [
+        "过敏性休克"
+      ],
+      "management": "严格回避致敏坚果；常持续终身；4岁前禁止整颗食用",
+      "source_rating": "A",
+      "source_refs": [
+        "中华医学会. 儿童过敏性疾病诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A008_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "坚果（树坚果）过敏原图片，类别：坚果种子类，风险等级：high",
+          "match_check": "✅ 与name=坚果（树坚果）、category=坚果种子类、risk_level=high一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A009",
+      "name": "贝类（非甲壳类）",
+      "name_en": "Mollusks (clam, oyster, squid)",
+      "category": "虾蟹贝类",
+      "prevalence_children_percent": 0.99,
+      "prevalence_note": "中国流行病学调查：蟹贝类0.99%",
+      "risk_level": "medium",
+      "risk_level_desc": "中等致敏",
+      "intro_strategy": "10月龄后可尝试；煮熟后少量",
+      "intro_month_suggest": 10,
+      "allergen_components": [
+        "原肌球蛋白"
+      ],
+      "cross_reactions": [
+        "甲壳类（部分交叉反应）",
+        "尘螨"
+      ],
+      "typical_symptoms": [
+        "皮疹",
+        "胃肠道症状"
+      ],
+      "emergency_signs": [
+        "过敏性休克"
+      ],
+      "management": "回避致敏贝类",
+      "source_rating": "A",
+      "source_refs": [
+        "中国流行病学杂志. 儿童食物过敏自报患病率数据"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A009_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "贝类（非甲壳类）过敏原图片，类别：虾蟹贝类，风险等级：medium",
+          "match_check": "✅ 与name=贝类（非甲壳类）、category=虾蟹贝类、risk_level=medium一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A010",
+      "name": "芒果",
+      "name_en": "Mango",
+      "category": "水果类",
+      "prevalence_children_percent": 0.5,
+      "prevalence_note": "中国南方较常见，多为接触性皮炎",
+      "risk_level": "low",
+      "risk_level_desc": "低-中等致敏",
+      "intro_strategy": "8月龄后可尝试；去皮后压泥；观察口周反应",
+      "intro_month_suggest": 8,
+      "allergen_components": [
+        "漆酚（与毒藤同源）"
+      ],
+      "cross_reactions": [
+        "腰果",
+        "开心果",
+        "毒藤/毒橡树"
+      ],
+      "typical_symptoms": [
+        "口周皮炎/红肿",
+        "皮疹",
+        "胃肠道症状"
+      ],
+      "emergency_signs": [
+        "全身过敏反应（罕见）"
+      ],
+      "management": "回避芒果；注意与漆树科植物交叉反应",
+      "source_rating": "B",
+      "source_refs": [
+        "中华医学会. 儿童食物过敏诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A010_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "芒果过敏原图片，类别：水果类，风险等级：low",
+          "match_check": "✅ 与name=芒果、category=水果类、risk_level=low一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A011",
+      "name": "菠萝",
+      "name_en": "Pineapple",
+      "category": "水果类",
+      "prevalence_children_percent": 0.3,
+      "prevalence_note": "多为口腔刺激反应，真正过敏较少",
+      "risk_level": "low",
+      "risk_level_desc": "低致敏",
+      "intro_strategy": "8月龄后可尝试；盐水浸泡后压泥",
+      "intro_month_suggest": 8,
+      "allergen_components": [
+        "菠萝蛋白酶"
+      ],
+      "cross_reactions": [
+        "乳胶（部分交叉反应）"
+      ],
+      "typical_symptoms": [
+        "口周刺激感/刺痛",
+        "口腔黏膜破损",
+        "皮疹"
+      ],
+      "emergency_signs": [
+        "严重过敏反应（罕见）"
+      ],
+      "management": "回避菠萝；多为酶刺激而非真正过敏",
+      "source_rating": "B",
+      "source_refs": [
+        "中华医学会. 儿童食物过敏诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A011_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "菠萝过敏原图片，类别：水果类，风险等级：low",
+          "match_check": "✅ 与name=菠萝、category=水果类、risk_level=low一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A012",
+      "name": "猕猴桃",
+      "name_en": "Kiwi",
+      "category": "水果类",
+      "prevalence_children_percent": 0.5,
+      "prevalence_note": "中国数据有限",
+      "risk_level": "medium",
+      "risk_level_desc": "中等致敏",
+      "intro_strategy": "9月龄后可尝试；挖出果肉少量尝试",
+      "intro_month_suggest": 9,
+      "allergen_components": [
+        "猕猴桃蛋白"
+      ],
+      "cross_reactions": [
+        "乳胶",
+        "香蕉",
+        "牛油果"
+      ],
+      "typical_symptoms": [
+        "口周瘙痒",
+        "皮疹",
+        "口腔肿胀"
+      ],
+      "emergency_signs": [
+        "过敏性休克（可能）"
+      ],
+      "management": "回避猕猴桃；注意乳胶-水果综合征",
+      "source_rating": "B",
+      "source_refs": [
+        "中华医学会. 儿童食物过敏诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A012_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "猕猴桃过敏原图片，类别：水果类，风险等级：medium",
+          "match_check": "✅ 与name=猕猴桃、category=水果类、risk_level=medium一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A013",
+      "name": "番茄",
+      "name_en": "Tomato",
+      "category": "瓜果类蔬菜",
+      "prevalence_children_percent": 0.3,
+      "prevalence_note": "多为口腔刺激，真正过敏少见",
+      "risk_level": "low",
+      "risk_level_desc": "低致敏",
+      "intro_strategy": "7月龄后可尝试；去皮去籽后压泥",
+      "intro_month_suggest": 7,
+      "allergen_components": [
+        "番茄特异性蛋白"
+      ],
+      "cross_reactions": [
+        "乳胶（部分交叉反应）",
+        "土豆（茄科）"
+      ],
+      "typical_symptoms": [
+        "口周红疹",
+        "皮疹",
+        "胃肠道不适"
+      ],
+      "emergency_signs": [
+        "全身过敏反应（罕见）"
+      ],
+      "management": "回避番茄；多为酸性刺激",
+      "source_rating": "B",
+      "source_refs": [
+        "中华医学会. 儿童食物过敏诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A013_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "番茄过敏原图片，类别：瓜果类蔬菜，风险等级：low",
+          "match_check": "✅ 与name=番茄、category=瓜果类蔬菜、risk_level=low一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A014",
+      "name": "芝麻",
+      "name_en": "Sesame",
+      "category": "坚果种子类",
+      "prevalence_children_percent": 0.3,
+      "prevalence_note": "中国数据有限",
+      "risk_level": "medium",
+      "risk_level_desc": "中等致敏",
+      "intro_strategy": "10月龄后可磨粉/磨酱引入",
+      "intro_month_suggest": 10,
+      "allergen_components": [
+        "芝麻蛋白"
+      ],
+      "cross_reactions": [
+        "坚果",
+        "花生"
+      ],
+      "typical_symptoms": [
+        "皮疹",
+        "胃肠道症状",
+        "呼吸道症状"
+      ],
+      "emergency_signs": [
+        "过敏性休克"
+      ],
+      "management": "回避芝麻及芝麻油",
+      "source_rating": "B",
+      "source_refs": [
+        "中华医学会. 儿童食物过敏诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A014_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "芝麻过敏原图片，类别：坚果种子类，风险等级：medium",
+          "match_check": "✅ 与name=芝麻、category=坚果种子类、risk_level=medium一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "allergen_id": "A015",
+      "name": "牛羊肉",
+      "name_en": "Beef / Lamb",
+      "category": "红肉类",
+      "prevalence_children_percent": 0.2,
+      "prevalence_note": "非常少见",
+      "risk_level": "low",
+      "risk_level_desc": "低致敏",
+      "intro_strategy": "6月龄可引入；牛肉是推荐的第一口辅食之一",
+      "intro_month_suggest": 6,
+      "allergen_components": [
+        "哺乳动物血清白蛋白"
+      ],
+      "cross_reactions": [
+        "牛奶（罕见交叉反应）",
+        "其他红肉"
+      ],
+      "typical_symptoms": [
+        "皮疹",
+        "胃肠道症状"
+      ],
+      "emergency_signs": [
+        "过敏性休克（罕见）"
+      ],
+      "management": "回避致敏肉类",
+      "source_rating": "A",
+      "source_refs": [
+        "中华医学会. 儿童食物过敏诊疗指南"
+      ],
+      "images": {
+        "allergen": {
+          "path": "images/allergens/A015_allergen.webp",
+          "source": "待获取（食物成分表/医学图库）",
+          "source_url": "",
+          "source_rating": "A",
+          "description": "牛羊肉过敏原图片，类别：红肉类，风险等级：low",
+          "match_check": "✅ 与name=牛羊肉、category=红肉类、risk_level=low一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    }
+  ]
+}

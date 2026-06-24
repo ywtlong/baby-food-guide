@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle - Light Red/Pink -->
+    <path
+        android:fillColor="#FFEBEE"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0"/>
+
+    <!-- Meat slice -->
+    <path
+        android:fillColor="#EF9A9A"
+        android:pathData="M50,100 Q50,60 100,60 Q150,60 150,100 Q150,140 100,140 Q50,140 50,100 Z"/>
+
+    <!-- Meat texture lines -->
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#E57373"
+        android:pathData="M60,80 Q100,75 140,80"/>
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#E57373"
+        android:pathData="M60,100 Q100,95 140,100"/>
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#E57373"
+        android:pathData="M60,120 Q100,115 140,120"/>
+
+    <!-- Garnish leaf -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M130,70 Q145,60 140,75 Q130,80 130,70 Z"/>
+
+</vector>

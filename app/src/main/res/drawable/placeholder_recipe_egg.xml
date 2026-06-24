@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle - Light Yellow -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0"/>
+
+    <!-- Bowl -->
+    <path
+        android:fillColor="#FFE082"
+        android:pathData="M40,100 Q40,150 100,150 Q160,150 160,100 Z"/>
+
+    <!-- Egg -->
+    <path
+        android:fillColor="#FFECB3"
+        android:pathData="M100,120 A25,30 0 1,1 100,60 A25,30 0 1,1 100,120"/>
+
+    <!-- Egg Yolk -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M100,105 A15,18 0 1,1 100,69 A15,18 0 1,1 100,105"/>
+
+    <!-- Steam -->
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M75,55 Q80,45 75,35"/>
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M100,50 Q105,40 100,30"/>
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M125,55 Q130,45 125,35"/>
+
+</vector>

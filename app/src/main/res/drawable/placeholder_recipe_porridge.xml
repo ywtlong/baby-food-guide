@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle - Light Orange -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0"/>
+
+    <!-- Bowl -->
+    <path
+        android:fillColor="#FFCC80"
+        android:pathData="M40,100 Q40,150 100,150 Q160,150 160,100 Z"/>
+
+    <!-- Bowl Interior -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M50,100 Q50,140 100,140 Q150,140 150,100 Z"/>
+
+    <!-- Rice/Porridge -->
+    <path
+        android:fillColor="#FFFDE7"
+        android:pathData="M55,100 Q60,130 100,130 Q140,130 145,100 Z"/>
+
+    <!-- Steam Lines -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M70,80 Q75,70 70,60"/>
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M100,75 Q105,65 100,55"/>
+    <path
+        android:strokeWidth="2"
+        android:strokeColor="#BDBDBD"
+        android:pathData="M130,80 Q135,70 130,60"/>
+
+</vector>

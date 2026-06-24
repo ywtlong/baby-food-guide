@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Background Circle - Light Pink -->
+    <path
+        android:fillColor="#FCE4EC"
+        android:pathData="M100,100m-95,0a95,95 0,1 1,190 0a95,95 0,1 1,-190 0"/>
+
+    <!-- Apple body -->
+    <path
+        android:fillColor="#F48FB1"
+        android:pathData="M100,50 Q140,50 150,90 Q160,130 130,160 Q100,180 70,160 Q40,130 50,90 Q60,50 100,50 Z"/>
+
+    <!-- Apple highlight -->
+    <path
+        android:fillColor="#F8BBD9"
+        android:pathData="M70,70 Q80,60 90,70 Q85,85 70,70 Z"/>
+
+    <!-- Apple stem -->
+    <path
+        android:fillColor="#795548"
+        android:pathData="M100,50 L100,35 Q105,30 100,25"/>
+
+    <!-- Apple leaf -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M100,40 Q115,30 110,45 Q100,48 100,40 Z"/>
+
+</vector>

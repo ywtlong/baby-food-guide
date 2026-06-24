@@ -1,0 +1,342 @@
+{
+  "_meta": {
+    "version": "1.1",
+    "date": "2026-06-13",
+    "source_rating_system": "S=国家卫健委/WHO/CDC/中国营养学会官方, A=三甲医院/期刊, B=平台审核内容, C=网络参考",
+    "disclaimer": "本数据仅供参考，具体喂养方案请遵医嘱。",
+    "image_support": true,
+    "image_count": 10
+  },
+  "data": [
+    {
+      "month_group": "6-7月龄",
+      "month_group_en": "6-7 months",
+      "key_milestone": "能扶坐、对食物感兴趣、挺舌反射消失",
+      "feeding_principle": "满6月龄起必须添加辅食，从富含铁的泥糊状食物开始；继续母乳喂养；每次只引入一种新食物，观察3天",
+      "recommended_texture": "泥糊状",
+      "texture_stage_id": "T1",
+      "texture_desc": "细腻泥糊，用勺子舀起后缓慢流下，无明显颗粒感",
+      "daily_meals_count": 1,
+      "daily_meals_note": "逐步增至每日1-2次",
+      "milk_feeds_count": 5,
+      "milk_amount_ml": 800,
+      "milk_note": "母乳或配方奶，奶量不低于600ml",
+      "food_groups_priority": [
+        "强化铁米粉/肉泥/肝泥（富含铁）",
+        "根茎类蔬菜泥（胡萝卜、南瓜、土豆）",
+        "低敏水果泥（苹果、香蕉、梨）"
+      ],
+      "portion_guidance": "每次1-2勺（约5-10g）开始，逐步增至每餐20-30g",
+      "portion_note": "辅食量不影响奶量",
+      "warning_signs": [
+        "对食物无兴趣",
+        "持续挺舌反射",
+        "进食后出现皮疹/腹泻/呕吐"
+      ],
+      "key_do": [
+        "第一口辅食选择强化铁米粉或肉泥/肝泥",
+        "蔬菜先于水果引入，避免嗜甜",
+        "保持食物原味，不加盐糖"
+      ],
+      "key_dont": [
+        "不要因担心过敏而盲目回避易过敏食物",
+        "不要一次引入多种新食物",
+        "不要强迫进食"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)",
+        "WHO. Guideline for complementary feeding of children aged 6-23 months(2023)"
+      ],
+      "images": {
+        "milestone": {
+          "path": "images/guidance/G_6_7月龄_milestone.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "6-7月龄里程碑示意图：能扶坐、对食物感兴趣、挺舌反射消失",
+          "match_check": "✅ 与month_group=6-7月龄、key_milestone=能扶坐、对食物感兴趣、挺舌反射消失一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "texture": {
+          "path": "images/guidance/G_6_7月龄_texture.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "6-7月龄推荐质地示意图：泥糊状",
+          "match_check": "✅ 与recommended_texture=泥糊状一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "month_group": "8-10月龄",
+      "month_group_en": "8-10 months",
+      "key_milestone": "能独坐、开始长牙、手眼协调能力增强",
+      "feeding_principle": "及时引入多样化食物，重视动物性食物的添加；鼓励自主进食尝试",
+      "recommended_texture": "末状/小颗粒",
+      "texture_stage_id": "T2",
+      "texture_desc": "软烂末状，可用舌头压碎，有小颗粒感但不粗糙",
+      "daily_meals_count": 2,
+      "daily_meals_note": "每日2-3次辅食",
+      "milk_feeds_count": 4,
+      "milk_amount_ml": 700,
+      "milk_note": "奶量约600-800ml",
+      "food_groups_priority": [
+        "肉泥/肝泥（红肉优先补铁）",
+        "蛋黄（从1/4个开始）",
+        "叶菜泥（菠菜、西兰花）",
+        "水果泥/果末",
+        "谷物粥/烂面条"
+      ],
+      "portion_guidance": "每餐50-80g，逐步增至100g",
+      "portion_note": "可混合2-3种已适应的食材",
+      "warning_signs": [
+        "长期只接受泥糊状食物",
+        "拒绝尝试新质地",
+        "体重增长缓慢"
+      ],
+      "key_do": [
+        "引入蛋黄（从1/4个开始，观察3天）",
+        "添加红肉泥（牛肉、猪肉）补铁",
+        "尝试软烂的手指食物（蒸软的胡萝卜条、南瓜块）"
+      ],
+      "key_dont": [
+        "不要长期只吃泥糊",
+        "不要因噎废食拒绝颗粒食物",
+        "不要给整颗坚果/葡萄等高风险食物"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ],
+      "images": {
+        "milestone": {
+          "path": "images/guidance/G_8_10月龄_milestone.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "8-10月龄里程碑示意图：能独坐、开始长牙、手眼协调能力增强",
+          "match_check": "✅ 与month_group=8-10月龄、key_milestone=能独坐、开始长牙、手眼协调能力增强一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "texture": {
+          "path": "images/guidance/G_8_10月龄_texture.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "8-10月龄推荐质地示意图：末状/小颗粒",
+          "match_check": "✅ 与recommended_texture=末状/小颗粒一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "month_group": "10-12月龄",
+      "month_group_en": "10-12 months",
+      "key_milestone": "能扶站、咀嚼能力增强、出现自主进食意愿",
+      "feeding_principle": "食物质地过渡到碎块状；培养自主进食；鼓励与家人共餐",
+      "recommended_texture": "碎块状/软烂小块",
+      "texture_stage_id": "T3",
+      "texture_desc": "碎块状，可用牙龈咀嚼，大小约5-8mm软烂小块",
+      "daily_meals_count": 3,
+      "daily_meals_note": "每日3次正餐+1-2次加餐",
+      "milk_feeds_count": 3,
+      "milk_amount_ml": 600,
+      "milk_note": "奶量约500-700ml",
+      "food_groups_priority": [
+        "碎肉/碎鱼/蛋（全蛋可尝试）",
+        "碎蔬菜/软烂豆类",
+        "软烂米饭/面条/小馄饨",
+        "水果块/条"
+      ],
+      "portion_guidance": "每日肉禽鱼50g，谷物50-100g，蔬菜适量",
+      "portion_note": "逐步接近家庭膳食",
+      "warning_signs": [
+        "仍只吃泥糊",
+        "拒绝所有颗粒/块状食物",
+        "1岁后不会咀嚼"
+      ],
+      "key_do": [
+        "尝试全蛋（如无过敏）",
+        "引入软烂的家庭食物",
+        "鼓励自己用手抓食物吃"
+      ],
+      "key_dont": [
+        "不要继续长期喂泥糊（90%家长会犯的错误）",
+        "不要给整颗坚果/爆米花等窒息风险食物",
+        "1岁内不要给蜂蜜"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国疾病预防控制中心. 6-23月龄婴幼儿辅食喂养指南(2024)"
+      ],
+      "images": {
+        "milestone": {
+          "path": "images/guidance/G_10_12月龄_milestone.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "10-12月龄里程碑示意图：能扶站、咀嚼能力增强、出现自主进食意愿",
+          "match_check": "✅ 与month_group=10-12月龄、key_milestone=能扶站、咀嚼能力增强、出现自主进食意愿一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "texture": {
+          "path": "images/guidance/G_10_12月龄_texture.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "10-12月龄推荐质地示意图：碎块状/软烂小块",
+          "match_check": "✅ 与recommended_texture=碎块状/软烂小块一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "month_group": "1-2岁",
+      "month_group_en": "13-24 months",
+      "key_milestone": "能独立行走、咀嚼能力显著增强、自主进食意识强",
+      "feeding_principle": "逐渐尝试淡口味的家庭膳食；培养规律进餐习惯；鼓励自主进食",
+      "recommended_texture": "小块状/软烂家庭食物",
+      "texture_stage_id": "T4",
+      "texture_desc": "小块状软烂食物，可用牙齿咀嚼，大小适合抓握",
+      "daily_meals_count": 3,
+      "daily_meals_note": "每日3次正餐+2次加餐",
+      "milk_feeds_count": 2,
+      "milk_amount_ml": 500,
+      "milk_note": "奶量约350-500ml，可引入巴氏消毒奶/酸奶",
+      "food_groups_priority": [
+        "家庭膳食（少盐少糖版）",
+        "全蛋",
+        "各类肉类/鱼类",
+        "豆腐/豆类",
+        "全谷物"
+      ],
+      "portion_guidance": "每日盐≤1.5g，食用油5-15g",
+      "portion_note": "可与成人同食但需单独调味",
+      "warning_signs": [
+        "挑食严重",
+        "体重不增或下降",
+        "过度依赖奶类"
+      ],
+      "key_do": [
+        "与家人共餐，培养饮食行为",
+        "提供多样化食物",
+        "允许用手抓食，逐步学会用勺"
+      ],
+      "key_dont": [
+        "盐不超过1.5g/天",
+        "不给含糖饮料/果汁",
+        "不强迫进食"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 7-24月龄婴幼儿喂养指南",
+        "中国营养学会. 中国居民膳食指南(2022) 学龄前儿童膳食指南"
+      ],
+      "images": {
+        "milestone": {
+          "path": "images/guidance/G_1_2岁_milestone.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "1-2岁里程碑示意图：能独立行走、咀嚼能力显著增强、自主进食意识强",
+          "match_check": "✅ 与month_group=1-2岁、key_milestone=能独立行走、咀嚼能力显著增强、自主进食意识强一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "texture": {
+          "path": "images/guidance/G_1_2岁_texture.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "1-2岁推荐质地示意图：小块状/软烂家庭食物",
+          "match_check": "✅ 与recommended_texture=小块状/软烂家庭食物一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    },
+    {
+      "month_group": "2-3岁",
+      "month_group_en": "25-36 months",
+      "key_milestone": "跑跳自如、语言能力快速发展、社交性进食",
+      "feeding_principle": "与家庭成员共食，保持均衡膳食；培养良好饮食行为",
+      "recommended_texture": "正常家庭食物（切小块）",
+      "texture_stage_id": "T5",
+      "texture_desc": "与成人食物质地相同，但需切成小块（约1-2cm），避免过硬/过韧",
+      "daily_meals_count": 3,
+      "daily_meals_note": "每日3次正餐+2次加餐",
+      "milk_feeds_count": 2,
+      "milk_amount_ml": 400,
+      "milk_note": "奶量约300-500ml",
+      "food_groups_priority": [
+        "均衡家庭膳食",
+        "适量坚果碎/酱（如花生酱）",
+        "全谷物/杂豆"
+      ],
+      "portion_guidance": "每日盐≤2g，食用油10-20g",
+      "portion_note": "注意零食选择，避免高糖高盐",
+      "warning_signs": [
+        "严重挑食偏食",
+        "肥胖或营养不良",
+        "零食替代正餐"
+      ],
+      "key_do": [
+        "鼓励自主进食，固定进餐时间",
+        "提供多样化食物选择",
+        "以身作则，家长示范良好饮食行为"
+      ],
+      "key_dont": [
+        "盐不超过2g/天",
+        "控制零食和含糖饮料",
+        "不在进餐时看电视/玩玩具"
+      ],
+      "source_rating": "S",
+      "source_refs": [
+        "中国营养学会. 中国居民膳食指南(2022) 学龄前儿童膳食指南"
+      ],
+      "images": {
+        "milestone": {
+          "path": "images/guidance/G_2_3岁_milestone.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "2-3岁里程碑示意图：跑跳自如、语言能力快速发展、社交性进食",
+          "match_check": "✅ 与month_group=2-3岁、key_milestone=跑跳自如、语言能力快速发展、社交性进食一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        },
+        "texture": {
+          "path": "images/guidance/G_2_3岁_texture.webp",
+          "source": "待AI生成",
+          "source_url": "",
+          "source_rating": "B",
+          "description": "2-3岁推荐质地示意图：正常家庭食物（切小块）",
+          "match_check": "✅ 与recommended_texture=正常家庭食物（切小块）一致",
+          "verified": false,
+          "verified_by": "",
+          "verified_date": ""
+        }
+      }
+    }
+  ]
+}
